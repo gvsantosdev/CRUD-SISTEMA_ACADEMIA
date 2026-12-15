@@ -7,17 +7,22 @@ export default class Academia {
     #Personais = new Map();
 
    adicionar_aluno(aluno) {
-    if (aluno instanceof Aluno && !this.buscar_aluno(aluno.cpf)) {
-        this.#Alunos.set(aluno.cpf, aluno);
-        return true;
-    }
+    if (!(aluno instanceof Aluno)) return false;
 
-    return false;
+    const cpf = aluno.getCpf();
+
+    if (!cpf || this.#Alunos.has(cpf)) return false;
+
+    this.#Alunos.set(cpf, aluno);
+    return true;
     }
- 
 
     buscar_aluno(cpf) {
         return this.#Alunos.get(cpf) || null;
+    }
+
+    listar_alunos(){
+        return [...this.#Alunos.values()];
     }
     remover_aluno(cpf) {
         

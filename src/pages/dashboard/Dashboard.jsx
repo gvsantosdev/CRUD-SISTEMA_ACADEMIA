@@ -7,7 +7,7 @@ function Dashboard() {
         <div className="Titulo">
             <h1>SISTEMA DE ACADEMIA</h1>
         </div>
-        <Nav />
+        <Navbar />
         </>
     )
 }

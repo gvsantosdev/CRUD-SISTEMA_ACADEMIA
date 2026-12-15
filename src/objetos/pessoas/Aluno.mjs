@@ -1,4 +1,4 @@
-export default class Aluno extends Pessao {
+export default class Aluno extends Pessoa {
     #objetivo;
     #plano;
 

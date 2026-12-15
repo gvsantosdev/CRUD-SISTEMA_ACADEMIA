@@ -22,7 +22,7 @@ export default class Pessoa {
     }
     
     setIdade(idade) {
-        if( idade && typeof idade == 'intereger') {
+        if( idade && typeof idade == 'number') {
             this.#idade = idade;
             return true;
         }
@@ -47,6 +47,9 @@ export default class Pessoa {
     }
     getSexo() {
         return this.#sexo;
+    }
+    getCpf() {
+        return this.#cpf;
     }
 }
 
